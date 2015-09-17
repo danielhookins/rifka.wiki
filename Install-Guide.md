@@ -48,5 +48,8 @@ In particular set-up your database:
 10. Migrate and seed the database  
 `php artisan migrate --seed`
 
-11. Point your web browser you your install location and log in using the default user settings. E.g.:  
+11. Rename the logo.example.png file.  You can replace this with your organisation's logo later.  
+`mv public/images/logo.example.png public/images/logo.png`  
+
+12. Point your web browser you your install location and log in using the default user settings. E.g.:  
 `http://localhost/rifka/public/`  
