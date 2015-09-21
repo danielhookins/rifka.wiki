@@ -1,7 +1,7 @@
 # Documentation
 
 ## Libraries
-* **[Rifka](#)**  
+* **[Rifka](https://github.com/danielhookins/rifka/wiki/Rifka-Library)**  
   A Library of Utilities for Rifka (Organisation) specific tasks.
 * **[AlamatUtils](#)**  
   A Library of Utilities for Address-Specific Tasks.
