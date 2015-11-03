@@ -11,3 +11,5 @@
   A Library of Utilities for Case-Specific Tasks.
 * **[UserUtils](#)**  
   A Library of Utilities for User-Specific Tasks.
+
+## Naming Conventions
