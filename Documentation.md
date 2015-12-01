@@ -11,7 +11,7 @@
   A Library of Utilities for Case-Specific Tasks.
 * **[UserUtils](#)**  
   A Library of Utilities for User-Specific Tasks.
-* **[LaporanUtils](https://github.com/danielhookins/rifka/wiki/LaporanUtils-Library)**
+* **[LaporanUtils](https://github.com/danielhookins/rifka/wiki/LaporanUtils-Library)**  
   A Library of Utilities for Report-Specific Tasks.
 
 ## Naming Conventions
