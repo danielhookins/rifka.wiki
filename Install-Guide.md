@@ -36,7 +36,8 @@ In particular set-up your database:
   DB_HOST=localhost
   DB_DATABASE=rifka
   DB_USERNAME=root
-  DB_PASSWORD=
+  DB_PASSWORD=password
+  DB_DB_BACKUP_PATH=C:/dropbox/db_backups/
   ``` 
   Also be sure to set up your default user.  You will need this to manage new users.  
   ```
